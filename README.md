@@ -1,16 +1,45 @@
-# gpx-privacy
+<h1 align="center">gpx-privacy</h1>
 
-Edit a GPX file to make it safe to share: trim your start and end, simplify the track and write a clean copy.
+<p align="center">
+  Edit a GPX file to make it safe to share: trim your start and end, simplify the track and write a clean copy.
+</p>
 
-[![npm version](https://img.shields.io/npm/v/gpx-privacy)](https://www.npmjs.com/package/gpx-privacy)
-[![license](https://img.shields.io/npm/l/gpx-privacy)](https://www.npmjs.com/package/gpx-privacy)
-[![node](https://img.shields.io/node/v/gpx-privacy)](https://www.npmjs.com/package/gpx-privacy)
+<p align="center">
+  <a href="https://www.npmjs.com/package/gpx-privacy"><img alt="npm version" src="https://img.shields.io/npm/v/gpx-privacy" /></a>
+  <a href="https://www.npmjs.com/package/gpx-privacy"><img alt="license" src="https://img.shields.io/npm/l/gpx-privacy" /></a>
+  <a href="https://www.npmjs.com/package/gpx-privacy"><img alt="node" src="https://img.shields.io/node/v/gpx-privacy" /></a>
+</p>
 
-Guide, examples and FAQ: https://oss.saimulislam.com/gpx-privacy/
+<p align="center">
+  <a href="https://oss.saimulislam.com/gpx-privacy/">Guide, examples and FAQ</a> ·
+  <a href="https://www.npmjs.com/package/gpx-privacy">npm</a> ·
+  <a href="https://github.com/saimulft/gpx-privacy">GitHub</a> ·
+  <a href="https://github.com/saimulft/gpx-privacy/blob/main/CHANGELOG.md">Changelog</a>
+</p>
+
+<p align="center">
+  <a href="https://oss.saimulislam.com/gpx-privacy/">
+  <img alt="The same bike ride on two maps: the original track starts and ends at a home marker, the cleaned track starts and ends outside a 500 m circle around it" src="https://oss.saimulislam.com/shots/gpx-privacy/map.webp" width="880" />
+  </a>
+</p>
+
+<p align="center">
+  <b>The same ride, before and after.</b> The first and last 500 m are cut so the track no longer leads to the door. Waypoints, device names and extension data such as heart rate are never written.
+</p>
 
 A recorded ride or run starts and ends at your front door. gpx-privacy hides the first and last 500 m of a track (wherever along the track they recur), simplifies what is left, works out the distance, climb and duration, and writes a minimal GPX file with nothing but positions, heights and times. It is a library and a command-line tool with one runtime dependency.
 
 [@tmcw/togeojson](https://github.com/placemark/togeojson) and [gpxparser](https://github.com/Luuka/GPXParser) read GPX into GeoJSON or plain objects, and leave the privacy step to you. gpx-privacy starts where they stop: it trims the ends, thins the line, and returns a clean file you can publish.
+
+## See it work
+
+### The summary it prints
+
+What was trimmed and simplified, and the stats of the clean copy.
+
+<img alt="gpx-privacy in a terminal: ride.gpx written to ride-public.gpx, 500 m trimmed from the start and end, points reduced from 1,228 to 500, distance 7.77 km, climb 26 m, duration 0:40:54" src="https://oss.saimulislam.com/shots/gpx-privacy/cli.webp" width="880" />
+
+More examples and the FAQ are on the [guide](https://oss.saimulislam.com/gpx-privacy/).
 
 ## Install
 
